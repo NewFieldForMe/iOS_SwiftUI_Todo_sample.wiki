@@ -4,3 +4,9 @@ Tipsをここに記載する。
 - [(at)PublishedがどのようにSwiftUIのViewを更新するのか](https://qiita.com/yimajo/items/8846207d2b7a17ace809)
 - [動作原理から理解するSwiftUI](https://qiita.com/yusuga/items/5ad13bf54952e1daca2e)
 - [SwiftUI Property WrappersクラスのwrappedValue・projectedValue一覧表](https://qiita.com/crea/items/0b59722ab21e8c6cbb30)
+
+## SwiftUIについて
+### TextField
+数字をBindするのに、TextFieldの`value`タイプを使えばいけるかと思ったが、うまく機能しなかった。(Xcode11.6)
+そこで以下の記事にあるように、`Int`を`String`に変換しつつBindを維持する手法を選んだ。
+- [Xcode 11.5 SwiftUI【TextField 数値Bindingしたい】](https://ameblo.jp/mojeld/entry-12602066438.html)
