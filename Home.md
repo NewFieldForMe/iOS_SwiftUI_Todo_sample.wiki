@@ -13,4 +13,4 @@ Tipsをここに記載する。
 - [Xcode 11.5 SwiftUI【TextField 数値Bindingしたい】](https://ameblo.jp/mojeld/entry-12602066438.html)
 
 ## Xcode12について
-[SwiftUIを楽にするSwift 5.3の新機能](https://zenn.dev/koher/articles/swift53-for-swiftui)
+- [SwiftUIを楽にするSwift 5.3の新機能](https://zenn.dev/koher/articles/swift53-for-swiftui)
